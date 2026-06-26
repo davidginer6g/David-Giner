@@ -63,7 +63,7 @@ Current roadmap:
 * Networking & Security Labs
 * Docker & Cloud Infrastructure
 * Kubernetes & Observability
-* Hybrid Cloud Infrastructure (Final Degree Project)
+* Hybrid Cloud Infrastructure
 
 ---
 
